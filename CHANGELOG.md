@@ -8,6 +8,16 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-11-09-web-lookups
+
+- /privacy: watch lookups now go to Anthropic (Claude API), which searches
+  the web for the watch; Anthropic replaces Google Gemini in the providers
+  table. Only the brand and reference number are sent. The specifications
+  found, and the pages they came from, are kept and may be shown to other
+  collectors who look up the same watch, never who looked it up or what
+  they own. Lookup counts are kept 40 days, and network addresses used to
+  count lookups before sign-in 2 days. Effective date November 9, 2026.
+
 ## public-2026-11-05-crash-reports
 
 - /privacy: crash reports (Sentry) added: what they contain, that they're
