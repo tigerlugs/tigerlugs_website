@@ -8,6 +8,16 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-05-memberships
+
+- /privacy: memberships. Apple or Google takes the payment (we never see
+  card details); RevenueCat receives the account ID and the Tiger Lugs
+  purchase history (plan, start or renewal, free trial) and is added to the
+  providers table. Apple is now also listed for revoking Tiger Lugs' access
+  when an account that uses Sign in with Apple is deleted. Saved Timegrapher
+  readings (never the audio) are listed with the synced collection.
+  Effective date December 5, 2026.
+
 ## public-2026-11-09-web-lookups
 
 - /privacy: watch lookups now go to Anthropic (Claude API), which searches
