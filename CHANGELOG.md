@@ -8,6 +8,13 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-06-analytics-traits
+
+- /privacy: the usage-analytics paragraph now says events can include the brands
+  you pick and general traits (membership, plan, roughly how many watches,
+  light/dark and text size), and never what you search for. Effective date
+  December 6, 2026. Nothing else changed.
+
 ## public-2026-12-05-ai-provider
 
 - /privacy: watch lookups are described as going to "our AI service
