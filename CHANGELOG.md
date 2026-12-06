@@ -8,6 +8,12 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-05-ai-provider
+
+- /privacy: watch lookups are described as going to "our AI service
+  provider", and the providers table lists an "AI web-search provider",
+  instead of naming the company. What is sent, and why, is unchanged.
+
 ## public-2026-12-05-memberships
 
 - /privacy: memberships. Apple or Google takes the payment (we never see
