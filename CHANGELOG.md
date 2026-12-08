@@ -8,6 +8,11 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-07-header-sync
+
+- The homepage and blog headers are now identical: same height, wordmark
+  size, rule underneath and link styling.
+
 ## public-2026-12-07-header
 
 - Homepage header matches the blog's: wordmark left, Home and Blog right.

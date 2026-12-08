@@ -30,13 +30,14 @@
   a { color: var(--gold-text); }
   img { max-width: 100%; height: auto; display: block; }
   .wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-  header { padding: 24px 0; border-bottom: 1px solid var(--border); }
+  header { padding: 20px 0; background: #FFFFFF; border-bottom: 1px solid var(--border); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
   .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
   .brand img { width: 32px; height: 32px; }
-  .brand span { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: 0.14em; font-size: 18px; }
-  header nav { display: flex; gap: 24px; align-items: center; font-size: 14px; font-weight: 600; }
-  header nav a { color: var(--ink); text-decoration: none; }
+  .brand span { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: 0.14em; font-size: 20px; }
+  header nav { display: flex; gap: 24px; align-items: center; }
+  header nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 0.02em; padding: 8px 0; }
+  header nav a:hover { color: var(--gold-text); }
   header nav a[aria-current] { color: var(--gold-text); border-bottom: 2px solid var(--gold); padding-bottom: 6px; }
   .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.24em; color: var(--gold-text); text-transform: uppercase; margin: 0 0 16px; }
   .headline { font-family: 'Cinzel', Georgia, serif; font-weight: 700; font-variant: small-caps; line-height: 1.08; margin: 0 0 16px; text-wrap: balance; }
