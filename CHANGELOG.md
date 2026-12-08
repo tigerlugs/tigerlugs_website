@@ -8,6 +8,13 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-07-analytics
+
+- Cloudflare Web Analytics on every page (homepage, blog, legal): page views,
+  country, referrer, no cookies, no visitor IDs.
+- /privacy: says so (website analytics paragraph and the providers table);
+  effective date December 7, 2026.
+
 ## public-2026-12-07-launch
 
 - Tiger Lugs 1.0 is on the App Store (US). The homepage is no longer a
