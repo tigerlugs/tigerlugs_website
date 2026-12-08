@@ -8,6 +8,11 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-07-nav
+
+- Header on the homepage and blog: Home and Blog, with the current page in
+  gold and underlined.
+
 ## public-2026-12-07-blog-link
 
 - Homepage: a Blog link in the header (right of the wordmark) and in the

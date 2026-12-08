@@ -118,9 +118,10 @@
   header { padding: 24px 0 0; background: #FFFFFF; }
   header .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
   header .brand { grid-column: 2; }
-  header nav { grid-column: 3; justify-self: end; }
+  header nav { grid-column: 3; justify-self: end; display: flex; gap: 24px; align-items: center; }
   header nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 0.02em; padding: 8px 0; }
   header nav a:hover { color: var(--gold-dark); }
+  header nav a[aria-current] { color: var(--gold-dark); border-bottom: 2px solid var(--gold); padding-bottom: 6px; }
   .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
   .brand img { width: 32px; height: 32px; }
   .brand span { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: 0.14em; font-size: 20px; }
@@ -269,7 +270,7 @@
       <img src="assets/logo.webp" alt="" width="32" height="32">
       <span>TIGER LUGS</span>
     </a>
-    <nav aria-label="Site"><a href="blog/">Blog</a></nav>
+    <nav aria-label="Site"><a href="/" aria-current="page">Home</a><a href="blog/">Blog</a></nav>
   </div>
 </header>
 
