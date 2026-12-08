@@ -11,7 +11,8 @@ Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 ## public-2026-12-07-header-sync
 
 - The homepage and blog headers are now identical: same height, wordmark
-  size, rule underneath and link styling.
+  size, rule underneath and link styling; the selected link is the same dark
+  gold on both.
 
 ## public-2026-12-07-header
 
