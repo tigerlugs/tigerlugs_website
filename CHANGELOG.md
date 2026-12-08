@@ -12,7 +12,8 @@ Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
 - The homepage and blog headers are now identical: same height, wordmark
   size, rule underneath and link styling; the selected link is the same dark
-  gold on both.
+  gold on both; fixed line heights, so the header no longer inherits each
+  page's text spacing (it was 3px taller on the blog).
 
 ## public-2026-12-07-header
 
