@@ -8,6 +8,11 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-07-blog-list
+
+- /blog: list page redesigned. Compact header ("The Tiger Lugs Blog."), posts as
+  cards with their own picture on the left; everything on the header's column.
+
 ## public-2026-12-07-nav
 
 - Header on the homepage and blog: Home and Blog, with the current page in
