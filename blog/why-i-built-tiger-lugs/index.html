@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why I Built Tiger Lugs: A Watch Box for Your Phone · Tiger Lugs</title>
+<meta name="description" content="A collector&#x27;s slides, spreadsheets and a Rolex GMT bought in 2020 led to Tiger Lugs: one app for the whole collection, from a virtual watch box and daily wear logging to cost per wear, insights and a built-in timegrapher.">
+<meta name="apple-itunes-app" content="app-id=6831393095">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://tigerlugs.com/blog/why-i-built-tiger-lugs/">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tigerlugs.com/blog/why-i-built-tiger-lugs/">
+<meta property="og:site_name" content="Tiger Lugs">
+<meta property="og:title" content="Why I Built Tiger Lugs: A Watch Box for Your Phone · Tiger Lugs">
+<meta property="og:description" content="A collector&#x27;s slides, spreadsheets and a Rolex GMT bought in 2020 led to Tiger Lugs: one app for the whole collection, from a virtual watch box and daily wear logging to cost per wear, insights and a built-in timegrapher.">
+<meta property="og:image" content="https://tigerlugs.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why I Built Tiger Lugs: A Watch Box for Your Phone", "description": "A collector's slides, spreadsheets and a Rolex GMT bought in 2020 led to Tiger Lugs: one app for the whole collection, from a virtual watch box and daily wear logging to cost per wear, insights and a built-in timegrapher.", "datePublished": "2026-12-07", "url": "https://tigerlugs.com/blog/why-i-built-tiger-lugs/", "author": {"@type": "Organization", "name": "Tiger Lugs"}, "publisher": {"@type": "Organization", "name": "Tiger Lugs", "url": "https://tigerlugs.com/"}, "image": "https://tigerlugs.com/assets/hero_box.jpg"}</script>
+<style>
+  :root {
+    color-scheme: light;
+    --canvas: #F6F8FA; --canvas-deep: #EDF0F4; --card: #FFFFFF; --border: #D4D9E2;
+    --gold: #B8860B; --gold-text: #8B6508; --ink: #111827; --muted: #4B5563; --faint: #6B7280;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #FFFFFF; color: var(--ink); font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.75; }
+  a { color: var(--gold-text); }
+  img { max-width: 100%; height: auto; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header { padding: 24px 0; border-bottom: 1px solid var(--border); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 32px; height: 32px; }
+  .brand span { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: 0.14em; font-size: 18px; }
+  header nav { display: flex; gap: 24px; align-items: center; font-size: 14px; font-weight: 600; }
+  header nav a { color: var(--ink); text-decoration: none; }
+  header nav a[aria-current] { color: var(--gold-text); }
+  .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.24em; color: var(--gold-text); text-transform: uppercase; margin: 0 0 16px; }
+  .headline { font-family: 'Cinzel', Georgia, serif; font-weight: 700; font-variant: small-caps; line-height: 1.08; margin: 0 0 16px; text-wrap: balance; }
+  .post-head { padding: 64px 0 32px; text-align: center; background: linear-gradient(180deg, #FFFFFF 0%, var(--canvas) 100%); }
+  .post-head h1 { font-size: clamp(36px, 7vw, 60px); max-width: 16em; margin-left: auto; margin-right: auto; }
+  .post-head .dek { color: var(--muted); max-width: 34em; margin: 0 auto 24px; font-size: 18px; line-height: 1.6; }
+  .byline { display: inline-flex; align-items: center; gap: 12px; font-size: 14px; color: var(--muted); text-align: left; max-width: 100%; }
+  .byline img { width: 40px; height: 40px; border-radius: 50%; background: var(--canvas-deep); object-fit: contain; }
+  .byline strong { color: var(--ink); font-weight: 600; }
+  .cover { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .cover img { border-radius: 16px; box-shadow: 0 24px 56px rgba(17,24,39,.14); }
+  article { max-width: 680px; margin: 0 auto; padding: 48px 16px 32px; }
+  article p { margin: 0 0 24px; color: #1F2937; }
+  article h2 { font-family: 'Cinzel', Georgia, serif; font-variant: small-caps; font-weight: 700; font-size: 28px; line-height: 1.2; margin: 48px 0 16px; }
+  article ul { margin: 0 0 24px; padding: 0; list-style: none; display: grid; gap: 16px; }
+  article li { padding-left: 24px; position: relative; color: #1F2937; }
+  article li::before { content: ''; position: absolute; left: 4px; top: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  article p:first-of-type { font-size: 20px; line-height: 1.6; color: var(--ink); }
+  article figure { margin: 32px -16px 32px; }
+  article figure img { width: 100%; border-radius: 12px; border: 1px solid var(--border); }
+  article figcaption { font-size: 13px; color: var(--faint); text-align: center; margin-top: 8px; line-height: 1.5; }
+  @media (min-width: 760px) { article figure { margin-left: -80px; margin-right: -80px; } }
+  .signoff { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; align-items: center; gap: 16px; }
+  .signoff img { width: 64px; height: 64px; border-radius: 50%; background: var(--canvas); object-fit: contain; }
+  .signoff strong { display: block; font-family: 'Cinzel', Georgia, serif; font-size: 22px; color: var(--ink); line-height: 1.2; }
+  .signoff span { font-size: 14px; color: var(--muted); }
+  .cta { max-width: 680px; margin: 0 auto 64px; padding: 0 16px; }
+  .cta .card { background: var(--canvas); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .cta .card img.cub { width: 72px; height: 72px; object-fit: contain; }
+  .cta .card div { flex: 1 1 220px; }
+  .cta h3 { font-family: 'Cinzel', Georgia, serif; font-variant: small-caps; font-size: 22px; margin: 0 0 4px; }
+  .cta p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+  .badge img { height: 44px; width: auto; }
+  .list { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; display: grid; gap: 16px; }
+  .list a.post { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+  .list a.post h2 { font-family: 'Cinzel', Georgia, serif; font-variant: small-caps; font-size: 26px; line-height: 1.2; margin: 0 0 8px; color: var(--ink); }
+  .list a.post p { margin: 0 0 8px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+  .list a.post span { font-size: 13px; color: var(--faint); }
+  footer { border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 13px; }
+  footer .wrap { display: grid; gap: 8px; }
+  footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+  footer nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/" aria-label="Tiger Lugs home"><img src="../../assets/logo.webp" alt="" width="32" height="32"><span>TIGER LUGS</span></a>
+  <nav><a href="/">Home</a><a href="/blog/" aria-current="page">Blog</a></nav>
+</div></header>
+<main>
+<div class="post-head"><div class="wrap">
+  <p class="eyebrow">The Tiger Lugs Blog</p>
+  <h1 class="headline">Why I Built Tiger Lugs</h1>
+  <p class="dek">A collector's slides, spreadsheets and a Rolex GMT bought in 2020 led to Tiger Lugs: one app for the whole collection, from a virtual watch box and daily wear logging to cost per wear, insights and a built-in timegrapher.</p>
+  <div class="byline"><span>December 7, 2026 · 6 min read</span></div>
+</div></div>
+<div class="cover"><img src="../../assets/hero_box.jpg" alt="Tiger Lugs on iPhone beside a virtual watch box of twelve watches" width="1400" height="1108"></div>
+<article>
+<p>It started somewhere quiet.</p>
+<p>I was on vacation at a remote Airbnb, deep in nature, with birds singing outside. That sounds poetic, but it's true. It was so calm that my mind finally had room to wander, and it wandered, as it usually does, to watches.</p>
+<p>Not to buying one. To everything around owning them.</p>
+<h2>A watch box made of slides</h2>
+<p>For well over a year, my watch box lived in Google Slides.</p>
+<p>I'd built a grid to match my real box: 2×4, then 3×4, then 3×5 as the collection grew. Every watch I owned had a picture sitting in its slot, so I could see the whole collection at once and rearrange it the way I would at home.</p>
+<p>Whenever I was thinking about a new watch, I did the same thing. I'd download a picture of it, drop it into an empty slot, and look. Does it fit? Does it repeat something I already own? Is there a gap it fills?</p>
+<figure><img src="../../assets/blog/slides_grid.jpg" alt="A 2 by 4 grid of watch photos on a white slide" loading="lazy"><figcaption>What my slide looked like, recreated here with invented demo watches.</figcaption></figure>
+<p>It worked, sort of. But it never looked like my watch box. It was a grid of photos on a white page, and I wanted to see my collection the way it actually sits at home: each watch resting on its cushion, in a real box. That picture stuck with me, and it's where the idea of a virtual watch box, one that looks like the real thing down to the velvet, really began.</p>
+<h2>And a spreadsheet for everything else</h2>
+<p>Next to the slides sat a spreadsheet. It started simply: which watch I wore, on which day. Then I added a few formulas to work out what each watch cost per wear, and checked those numbers more often than I'd like to admit.</p>
+<p>Then one evening my partner asked the question every collector dreads: "How much have you actually spent on watches? You keep losing money on them."</p>
+<p>I was sure I wasn't. Mostly sure. So I did what any reasonable collector would do: I set out to prove it, with data. In went what I paid for every watch, what I'd sold, and whether each sale made or lost money.</p>
+<p>The spreadsheet settled the argument. I'll leave it to you to guess who won.</p>
+<p>By then the spreadsheet had become truly exhaustive. But it only worked when I remembered to fill it in, and plenty of days I didn't. Between the slides and the spreadsheet, I had all the pieces. They just didn't talk to each other, and keeping them up to date felt like a chore.</p>
+<h2>The cost-per-wear promise</h2>
+<p>There's an older thread too.</p>
+<p>When I bought my Rolex GMT in 2020, I told a friend that I'd spent so much money on it, I now had to wear it often enough to make the cost per wear negligible. That was how I'd justify the price.</p>
+<p>I meant it half as a joke. But the idea stuck: a watch isn't expensive or cheap on its own. It's what you paid, divided by how often you wear it.</p>
+<h2>Looking for an app, and not finding one</h2>
+<p>So, back at that quiet Airbnb, all of it came together: the slides, the spreadsheet, the cost-per-wear promise.</p>
+<p>I looked for a watch app that could do it. I couldn't find one that gave me a real watch box I could see and rearrange, together with a simple way to log my wears and see what they meant. So I decided to build it.</p>
+<h2>From prototype to Tiger Lugs</h2>
+<p>At first it was just a prototype for me. I wasn't sure it would ever become a real app.</p>
+<p>But it came out better than I expected, and I started to think other collectors might want it too. So I did my homework. I read through forum threads and comments, looked at what collectors complained about, and kept asking what would make the app genuinely useful.</p>
+<p>That became Tiger Lugs.</p>
+<figure><img src="../../assets/blog/box_2x4.jpg" alt="The same eight watches in a 2×4 Tiger Lugs Watch Box" loading="lazy"><figcaption>The same eight watches, in Tiger Lugs: a virtual watch box that looks like the real one.</figcaption></figure>
+<h2>What it does</h2>
+<ul><li><strong>Everything under one roof.</strong> Your collection, what you wear, what you paid and what it's costing you, all in one app. No slides in one tab, a spreadsheet in another and notes somewhere else. That was the goal from day one.</li><li><strong>A virtual watch box.</strong> Not a list or a grid of photos, but a watch box that looks like the real one at home. Upload a picture of your watch and we remove the background, so it sits right in its slot. Arrange it your way and build more than one box.</li><li><strong>One tap a day.</strong> Log the watch you're wearing and build a streak. Your Wrist Journal remembers every wear, by day and by occasion.</li><li><strong>Insights.</strong> Over time, your wears tell a story: the pieces you reach for most, the styles you lean toward, and where your money really went, brand by brand. Cost per wear sits at the heart of it, coming down a little every time you strap a watch on, so you can see which pieces earn their place. A Wrist Report at the end of every month shows how your habits, and your taste, change over time.</li><li><strong>Tools for the bench.</strong> A timegrapher that listens to your watch through your phone and reports its rate, beat error and beat rate in about 30 seconds, plus a setter that walks you through getting the moon phase and GMT exactly right.</li></ul>
+<figure><img src="../../assets/blog/journal_cpw.jpg" alt="The Tiger Lugs Wrist Journal and cost-per-wear breakdown on iPhone" loading="lazy"><figcaption>What replaced my spreadsheet: the Wrist Journal, with every wear logged in one tap and cost per wear worked out for you.</figcaption></figure>
+<p>It's the tool I wanted all along: my slides and my spreadsheet, finally in one place, and a lot nicer to look at.</p>
+<p>My GMT, for the record, is still working on its cost per wear. Every wear brings the number down a little more, and someday I'll get to go back to that friend and say: I did what I told you I would.</p>
+<p>If you keep your collection in a spreadsheet, a notes app or a slide deck of your own, I built this for you. I'd love to hear what you think.</p>
+<p>One more thing: Tiger Lugs isn't a big company. It's an independent project, built by one collector who got tired of slides and spreadsheets. So every App Store rating, every share with a friend who'd get it, and every note telling us what to build next really does make a difference. Thank you for that.</p>
+<p>Write to us at <a href="mailto:support@tigerlugs.com">support@tigerlugs.com</a>, or say hello on Instagram at <a href="https://instagram.com/tigerlugs">@tigerlugs</a>. I read every message.</p>
+<div class="signoff"><img src="../../assets/blog/../cub_wave.webp" alt=""><div><strong>Toby</strong><span>The Tiger Lugs cub</span></div></div>
+</article>
+<div class="cta"><div class="card">
+  <div><h3>Your box is waiting.</h3><p>Tiger Lugs is now on iPhone. Android is on its way: <a href="/#android">get notified</a>.</p></div>
+  <a class="badge" href="https://apps.apple.com/app/id6831393095"><img src="../../assets/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <nav><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:support@tigerlugs.com">support@tigerlugs.com</a><a href="https://instagram.com/tigerlugs">Instagram</a></nav>
+  <p>Tiger Lugs is made and operated by VinDee LLC, a California limited liability company based in Vista, CA.</p>
+  <p>Not affiliated with any watch brand. All trademarks belong to their owners.</p>
+  <p>© 2026 VinDee LLC. All rights reserved.</p>
+</div></footer>
+</body>
+</html>

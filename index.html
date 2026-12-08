@@ -4,37 +4,90 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="BgoRR10ZT69TWwiBZsBxOqUCnsGwzTKtjXXpV1FkwZ0" />
-<title>Tiger Lugs · Wear your watches. We'll keep score.</title>
-<meta name="description" content="Tiger Lugs is the app for watch collectors who actually wear their watches. Log what's on your wrist, see what each watch really costs per wear, and keep your collection in a virtual watch box. Coming soon to iPhone and Android.">
+<title>Tiger Lugs · The app for collectors who wear their watches</title>
+<meta name="description" content="Tiger Lugs is an app for watch collectors who wear their watches. Log what's on your wrist each day, keep your collection in a virtual watch box, and see what each watch really costs per wear.">
+<meta name="apple-itunes-app" content="app-id=6831393095">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#F7F5F0">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://tigerlugs.com/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tigerlugs.com/">
+<meta property="og:site_name" content="Tiger Lugs">
 <meta property="og:title" content="Tiger Lugs · Wear your watches. We'll keep score.">
-<meta property="og:description" content="The app for collectors who actually wear their watches. Coming soon to iPhone and Android. Join the launch list.">
+<meta property="og:description" content="The app for collectors who wear their watches. Now on iPhone.">
 <meta property="og:image" content="https://tigerlugs.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tigerlugs.com/#org",
+      "name": "Tiger Lugs",
+      "legalName": "VinDee LLC",
+      "url": "https://tigerlugs.com/",
+      "logo": "https://tigerlugs.com/assets/apple-touch-icon.png",
+      "email": "support@tigerlugs.com",
+      "sameAs": ["https://instagram.com/tigerlugs"],
+      "address": { "@type": "PostalAddress", "addressLocality": "Vista", "addressRegion": "CA", "addressCountry": "US" }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Tiger Lugs",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "description": "An app for watch collectors who wear their watches: daily wear logging with streaks, a virtual watch box with your own photos, cost per wear, a wrist journal, monthly reports and bench tools like a timegrapher.",
+      "url": "https://tigerlugs.com/",
+      "downloadUrl": "https://apps.apple.com/app/id6831393095",
+      "publisher": { "@id": "https://tigerlugs.com/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to download and use, with an optional membership" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is Tiger Lugs?", "acceptedAnswer": { "@type": "Answer", "text": "Tiger Lugs is an app for watch collectors who wear their watches. You log the watch on your wrist each day, keep your collection in a virtual watch box, and see what each watch really costs per wear. It's made by VinDee LLC in Vista, California." } },
+        { "@type": "Question", "name": "What is the Tiger Lugs Watch Box?", "acceptedAnswer": { "@type": "Answer", "text": "The Tiger Lugs Watch Box is a virtual watch box that looks like a real one. Upload a picture of each watch and Tiger Lugs removes the background, so it sits right in its own slot. You can arrange the slots, keep more than one box, and open Showcase to see the box full screen." } },
+        { "@type": "Question", "name": "Is Tiger Lugs free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tiger Lugs is free to download and use, and you can stay on the free plan for as long as you like. An optional membership adds more for bigger collections." } },
+        { "@type": "Question", "name": "Is Tiger Lugs on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Tiger Lugs is on iPhone today. Leave your email on tigerlugs.com and we'll write once, when it reaches Google Play." } },
+        { "@type": "Question", "name": "Is my watch collection private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your photos are processed on your phone, there are no ads, and we don't sell your data. What you add stays private to your account." } },
+        { "@type": "Question", "name": "Will my watch be in Tiger Lugs?", "acceptedAnswer": { "@type": "Answer", "text": "Very likely. The catalog covers more than 21,000 watches from 205 brands. If yours isn't there, Tiger Lugs can look it up for you and fill in the specs, or you can add it by hand." } }
+      ]
+    }
+  ]
+}
+</script>
 <style>
+  /* The App Store panels' look (VinDee, 2026-12-07): a cool white canvas,
+     a gold caps eyebrow, a two-line Cinzel headline with the second line in
+     gold, one quiet line of Montserrat, real screens. Colours follow the
+     app's own tokens (lib/core/constants/app_colors.dart). */
   :root {
     color-scheme: light;
-    --canvas: #F7F5F0;
+    --canvas: #F6F8FA;
+    --canvas-deep: #EDF0F4;
     --card: #FFFFFF;
-    --border: #E2D9CC;
-    --gold: #B8860B;
-    --gold-soft: #D4AF37;
+    --border: #D4D9E2;
+    --gold: #B8860B;        /* fills and large text */
+    --gold-text: #8B6508;   /* small text: 4.5:1 on white */
+    --gold-dark: #D4AF37;   /* on obsidian */
     --gold-tint: rgba(184, 134, 11, 0.10);
-    --ink: #1B1B1F;
-    --muted: #5B5B63;
-    --faint: #8A8A92;
-    --on-gold: #14161A;
-    --radius: 18px;
+    --ink: #111827;
+    --muted: #4B5563;
+    --faint: #6B7280;
+    --obsidian: #0B0D11;
+    --obsidian-card: #13161D;
+    --obsidian-border: #2B3240;
+    --on-dark: #F5F7FA;
+    --on-dark-muted: #9EA6B5;
+    --radius: 16px;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -44,121 +97,161 @@
     color: var(--ink);
     font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     font-size: 16px;
-    line-height: 1.55;
+    line-height: 1.6;
     overflow-x: hidden;
   }
-  a { color: var(--gold); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
-  .display { font-family: 'Cinzel', Georgia, serif; letter-spacing: 0.06em; }
+  a { color: var(--gold-text); }
+  img { max-width: 100%; height: auto; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+  /* The panels' type: eyebrow, two-line headline, one quiet line */
+  .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.24em; color: var(--gold-text); text-transform: uppercase; margin: 0 0 16px; }
+  .headline { font-family: 'Cinzel', Georgia, serif; font-weight: 700; font-variant: small-caps; text-transform: none; line-height: 1.08; letter-spacing: 0.01em; margin: 0 0 16px; text-wrap: balance; }
+  .headline .gold { color: var(--gold); display: block; }
+  h1.headline { font-size: clamp(36px, 8.4vw, 64px); }
+  h2.headline { font-size: clamp(30px, 6.4vw, 48px); }
+  .lede { font-size: 17px; color: var(--muted); margin: 0 0 24px; max-width: 32em; }
+  .center { text-align: center; }
+  .center .lede { margin-left: auto; margin-right: auto; }
 
   /* Header */
-  header { padding: 18px 0 8px; }
-  /* Wordmark only: the hero cub just below is the logo on this page. */
+  header { padding: 24px 0 0; background: #FFFFFF; }
   header .wrap { display: flex; justify-content: center; }
-  .brand { text-decoration: none; color: var(--ink); }
+  .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 32px; height: 32px; }
   .brand span { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: 0.14em; font-size: 20px; }
 
-  /* Hero */
-  .hero { padding: 12px 0 32px; }
-  .hero .wrap { display: grid; gap: 8px; align-items: center; }
-  .hero-cub { display: flex; justify-content: center; }
-  .hero-cub img { width: min(44vw, 200px); height: auto; animation: float 5s ease-in-out infinite; filter: drop-shadow(0 18px 24px rgba(120, 84, 30, 0.16)); }
-  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-  .eyebrow { font-size: 13.5px; font-weight: 700; letter-spacing: 0.1em; color: var(--gold); text-transform: uppercase; margin: 0 0 10px; }
-  h1 { font-family: 'Cinzel', Georgia, serif; font-weight: 700; font-size: clamp(27px, 7.2vw, 50px); line-height: 1.12; margin: 0 0 14px; letter-spacing: 0.01em; }
-  h1 .gold { color: var(--gold); display: block; }
-  .lede { font-size: 17px; color: var(--muted); margin: 0 0 22px; max-width: 34em; }
+  /* Hero: the panels' gradient, then the phone and the box from panels 1 and 2 */
+  .hero {
+    padding: 40px 0 0;
+    background:
+      radial-gradient(900px 700px at 70% 80%, rgba(184,134,11,.08), transparent 70%),
+      linear-gradient(180deg, #FFFFFF 0%, var(--canvas) 50%, var(--canvas-deep) 100%);
+  }
+  .hero .wrap { display: grid; gap: 32px; align-items: center; }
+  /* faded on every side, so the image melts into the page's gradient */
+  .hero-art img {
+    width: 100%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0, #000 6%, #000 80%, transparent 100%);
+    -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0, #000 6%, #000 80%, transparent 100%);
+            mask-composite: intersect;
+  }
+  .get { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .badge img { height: 48px; width: auto; }
+  .get .note { font-size: 14px; color: var(--muted); margin: 0; }
+  .get .note strong { color: var(--ink); font-weight: 600; }
 
-  /* Signup card */
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 10px 30px rgba(60, 45, 20, 0.07); }
-  .signup { padding: 16px; max-width: 480px; }
-  .signup label.title { display: block; font-weight: 700; font-size: 15px; margin-bottom: 10px; }
+  section { padding: 48px 0; }
+  section.tight { padding: 0 0 48px; }
+
+  /* Gallery: the ten App Store panels, swiped like the App Store */
+  .gallery-head { margin-bottom: 32px; }
+  .gallery {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 8px max(16px, env(safe-area-inset-left, 0px)) 24px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .gallery::-webkit-scrollbar { display: none; }
+  .gallery img {
+    flex: 0 0 auto; width: min(68vw, 280px); height: auto; scroll-snap-align: center;
+    border-radius: 24px; box-shadow: 0 16px 40px rgba(17, 24, 39, 0.10);
+  }
+  @media (min-width: 1120px) { .gallery { padding-left: calc((100vw - 1120px) / 2 + 16px); scroll-snap-type: none; } }
+  .gallery-nav { display: flex; justify-content: center; gap: 8px; }
+  .gallery-nav button {
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border); background: var(--card);
+    font-size: 20px; color: var(--muted); cursor: pointer; transition: transform .11s ease-out;
+  }
+  .gallery-nav button:active { transform: scale(0.97); }
+
+  /* The Watch Box, on obsidian */
+  .box-section { background: var(--obsidian); color: var(--on-dark); }
+  .box-section .eyebrow { color: var(--gold-dark); }
+  .box-section .headline { color: var(--on-dark); }
+  .box-section .headline .gold { color: var(--gold-dark); }
+  .box-section .lede { color: var(--on-dark-muted); }
+  .box-grid { display: grid; gap: 32px; align-items: center; }
+  .box-art img { border-radius: 8px; box-shadow: 0 32px 64px rgba(0,0,0,.5); }
+  .points { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .points li { display: grid; grid-template-columns: 24px 1fr; gap: 8px; color: var(--on-dark-muted); font-size: 15px; }
+  .points li strong { color: var(--on-dark); font-weight: 600; display: block; }
+  .points li::before { content: ''; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--gold-dark); }
+
+  /* Everyday features */
+  .features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
+  .feature { padding: 24px; }
+  .feature .eyebrow { margin-bottom: 8px; font-size: 11px; }
+  .feature h3 { font-family: 'Cinzel', Georgia, serif; font-variant: small-caps; font-weight: 700; font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  /* Trust */
+  .trust { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); padding: 0; margin: 0; list-style: none; }
+  .trust li { display: flex; gap: 16px; align-items: center; font-weight: 600; font-size: 15px; }
+  .trust img { width: 56px; height: 56px; object-fit: contain; flex: none; }
+
+  /* Android waitlist */
+  .android { max-width: 560px; margin: 0 auto; padding: 24px; }
   .field { display: flex; gap: 8px; flex-wrap: wrap; }
   .field input[type=email] {
-    flex: 1 1 220px; min-width: 0; height: 50px; padding: 0 14px;
-    border-radius: 12px; border: 1.5px solid var(--border); background: var(--canvas);
+    flex: 1 1 220px; min-width: 0; height: 48px; padding: 0 16px;
+    border-radius: 12px; border: 1px solid var(--border); background: var(--canvas);
     font: inherit; font-size: 16px; color: var(--ink); outline: none; transition: border-color .15s, box-shadow .15s;
   }
   .field input[type=email]:focus { border-color: var(--gold); box-shadow: 0 0 0 4px var(--gold-tint); }
-  .platforms { display: flex; gap: 8px; margin: 12px 0 4px; align-items: center; flex-wrap: wrap; }
-  .platforms .hint { font-size: 13px; color: var(--muted); margin-right: 2px; }
-  .chip {
-    height: 34px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--border); background: var(--card);
-    font: inherit; font-size: 13px; font-weight: 600; color: var(--muted); cursor: pointer; transition: all .15s;
-  }
-  .chip[aria-pressed=true] { border-color: var(--gold); background: var(--gold); color: var(--on-gold); }
-  .chip:focus-visible, .btn:focus-visible, .field input:focus-visible { outline: 3px solid var(--gold-tint); outline-offset: 2px; }
   .btn {
-    height: 50px; padding: 0 22px; border: 0; border-radius: 12px; cursor: pointer;
-    background: var(--gold); color: var(--on-gold); font: inherit; font-weight: 700; font-size: 15px; letter-spacing: 0.04em;
-    transition: transform .1s ease-out, filter .15s; white-space: nowrap;
+    height: 48px; padding: 0 24px; border: 0; border-radius: 12px; cursor: pointer;
+    background: var(--gold); color: #14161A; font: inherit; font-weight: 700; font-size: 14px; letter-spacing: 0.08em;
+    transition: transform .11s ease-out, filter .15s; white-space: nowrap;
   }
   .btn:hover { filter: brightness(1.06); }
   .btn:active { transform: scale(0.97); }
   .btn[disabled] { opacity: .65; cursor: default; }
-  .signup .submit { width: 100%; margin-top: 12px; }
-  .fine { font-size: 12.5px; color: var(--faint); margin: 10px 2px 0; }
-  .error { color: #B3261E; font-size: 13.5px; margin: 10px 2px 0; display: none; }
+  .btn:focus-visible, .field input:focus-visible, .gallery-nav button:focus-visible, .badge:focus-visible { outline: 3px solid var(--gold-tint); outline-offset: 2px; }
+  .fine { font-size: 12px; color: var(--faint); margin: 8px 0 0; }
+  .error { color: #B3261E; font-size: 14px; margin: 8px 0 0; display: none; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-
-  .done { display: none; text-align: center; padding: 8px 4px 4px; }
-  .done img { width: 150px; height: 150px; object-fit: contain; animation: pop .5s cubic-bezier(.2,1.4,.4,1); }
+  .done { display: none; text-align: center; }
+  .done img { width: 120px; height: 120px; object-fit: contain; margin: 0 auto 8px; animation: pop .5s cubic-bezier(.2,1.4,.4,1); }
   @keyframes pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-  .done h3 { font-family: 'Cinzel', Georgia, serif; font-size: 22px; margin: 4px 0 6px; }
-  .done p { color: var(--muted); margin: 0 0 14px; font-size: 15px; }
-  .btn.ghost { background: var(--card); border: 1.5px solid var(--border); color: var(--ink); height: 44px; font-size: 14px; }
-  .signup.is-done form { display: none; }
-  .signup.is-done .done { display: block; }
-
-  /* Tour */
-  section { padding: 32px 0; }
-  .section-head { text-align: center; margin-bottom: 18px; }
-  .section-head h2 { font-family: 'Cinzel', Georgia, serif; font-size: clamp(24px, 6vw, 34px); margin: 0 0 6px; }
-  .section-head p { color: var(--muted); margin: 0; }
-  .tour { max-width: 520px; margin: 0 auto; padding: 16px 16px 20px; position: relative; user-select: none; -webkit-user-select: none; }
-  .bars { display: flex; gap: 6px; margin-bottom: 8px; }
-  .bars span { flex: 1; height: 4px; border-radius: 2px; background: var(--border); overflow: hidden; }
-  .bars i { display: block; height: 100%; width: 0; background: var(--gold); }
-  .slide-stage { position: relative; overflow: hidden; cursor: pointer; touch-action: pan-y; }
-  .track { display: flex; transition: transform .6s cubic-bezier(.4, 0, .2, 1); will-change: transform; }
-  .track.no-anim { transition: none; }
-  .slide { flex: 0 0 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px 6px; }
-  .slide img { width: 210px; height: 210px; object-fit: contain; margin: 6px 0 8px; transform: translateY(8px) scale(.96); transition: transform .6s cubic-bezier(.2,.9,.3,1); }
-  .slide.active img { transform: none; }
-  .slide h3 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.25; margin: 4px 0 8px; }
-  .slide h3 em { font-style: normal; color: var(--gold); }
-  .slide p { color: var(--muted); margin: 0 auto; max-width: 26em; font-size: 15px; }
-  .tour-nav { display: flex; justify-content: center; gap: 10px; margin-top: 4px; }
-  .tour-nav button { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--border); background: var(--card); font-size: 18px; color: var(--muted); cursor: pointer; }
+  .done h3 { font-family: 'Cinzel', Georgia, serif; font-size: 22px; margin: 0 0 8px; }
+  .done p { color: var(--muted); margin: 0; font-size: 15px; }
+  .android.is-done form { display: none; }
+  .android.is-done .done { display: block; }
 
   /* FAQ */
-  .faq { max-width: 680px; margin: 0 auto; display: grid; gap: 10px; }
-  details { padding: 4px 16px; }
-  summary { cursor: pointer; font-weight: 700; padding: 12px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  .faq { max-width: 720px; margin: 0 auto; display: grid; gap: 8px; }
+  details { padding: 0 16px; }
+  summary { cursor: pointer; font-weight: 600; padding: 16px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: '+'; color: var(--gold); font-size: 20px; line-height: 1; }
   details[open] summary::after { content: '–'; }
-  details p { margin: 0 0 14px; color: var(--muted); }
+  details p { margin: 0 0 16px; color: var(--muted); }
 
-  .cta-again { text-align: center; }
-  .cta-again img { width: 140px; height: 140px; object-fit: contain; }
-  .cta-again h2 { font-family: 'Cinzel', Georgia, serif; font-size: clamp(22px, 5.6vw, 30px); margin: 4px 0 14px; }
+  .finale { text-align: center; background: linear-gradient(180deg, var(--canvas) 0%, #FFFFFF 100%); }
+  .finale.tight { padding-top: 0; }
+  .finale .get { justify-content: center; }
 
   /* Footer */
-  footer { border-top: 1px solid var(--border); padding: 24px 0 32px; color: var(--muted); font-size: 13.5px; }
-  footer .wrap { display: grid; gap: 10px; }
-  footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
+  footer { border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 13px; background: #FFFFFF; }
+  footer .wrap { display: grid; gap: 8px; }
+  footer nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
   footer nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
   footer p { margin: 0; }
+  .legal-apple { color: var(--faint); font-size: 12px; }
 
-  @media (min-width: 860px) {
-    .hero { padding: 28px 0 48px; }
-    .hero .wrap { grid-template-columns: 1.15fr 1fr; gap: 32px; }
-    .hero-cub { order: 2; }
-    .hero-cub img { width: 420px; }
+  @media (min-width: 880px) {
+    .hero { padding-top: 56px; }
+    .hero .wrap { grid-template-columns: 1fr 1.1fr; gap: 48px; }
+    h1.headline { font-size: clamp(40px, 4.4vw, 54px); }
+    .hero-copy { padding-bottom: 64px; }
+    .box-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+    section { padding: 64px 0; }
+    section.tight { padding: 0 0 64px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -167,6 +260,7 @@
 <header>
   <div class="wrap">
     <a class="brand" href="/" aria-label="Tiger Lugs home">
+      <img src="assets/logo.webp" alt="" width="32" height="32">
       <span>TIGER LUGS</span>
     </a>
   </div>
@@ -175,108 +269,155 @@
 <main>
   <div class="hero">
     <div class="wrap">
-      <div class="hero-cub">
-        <img id="heroCub" src="assets/cub_wave.webp" alt="The Tiger Lugs tiger cub waving hello, wearing a wristwatch" width="300" height="300">
-      </div>
-      <div>
-        <p class="eyebrow">Coming soon to iPhone &amp; Android</p>
-        <h1>Wear your watches. <span class="gold">We'll keep score.</span></h1>
-        <p class="lede">Tiger Lugs is built for collectors who actually wear their watches. Log what's on your wrist each day and Tiger Lugs does the rest: your streak, what each watch really costs per wear, the pieces you reach for most, and plenty more to discover. All kept in a beautiful virtual watch box.</p>
-
-        <div class="card signup" id="signup">
-          <form id="waitlistForm" novalidate>
-            <label class="title" for="email">Join the launch list</label>
-            <div class="field">
-              <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
-            </div>
-            <div class="platforms" role="group" aria-label="Which phone do you use? (optional)">
-              <span class="hint">I use</span>
-              <button type="button" class="chip" data-platform="ios" aria-pressed="false">iPhone</button>
-              <button type="button" class="chip" data-platform="android" aria-pressed="false">Android</button>
-            </div>
-            <div class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
-            <button class="btn submit" type="submit" id="submitBtn">NOTIFY ME AT LAUNCH</button>
-            <p class="error" id="formError" role="alert"></p>
-            <p class="fine">One email when we launch. No spam, unsubscribe anytime. See our <a href="privacy/">Privacy Policy</a>.</p>
-          </form>
-          <div class="done" aria-live="polite">
-            <img src="assets/cub_celebrate.webp" alt="" width="150" height="150">
-            <h3>You're on the list!</h3>
-            <p>We'll email you the moment Tiger Lugs is ready.</p>
-            <button class="btn ghost" type="button" id="shareBtn">Tell a fellow collector</button>
-          </div>
+      <div class="hero-copy">
+        <p class="eyebrow">Now on iPhone</p>
+        <h1 class="headline">Wear your watches. <span class="gold">We'll keep score.</span></h1>
+        <p class="lede">The app for collectors who actually wear their watches. Log what's on your wrist each day, keep your collection in a virtual watch box, and let cost per wear show which pieces earn their place.</p>
+        <div class="get">
+          <a class="badge" href="https://apps.apple.com/app/id6831393095" aria-label="Download Tiger Lugs on the App Store">
+            <img src="assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48">
+          </a>
         </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/hero_box.jpg" alt="Tiger Lugs on iPhone: the daily wrist check beside a virtual watch box of twelve watches" width="1400" height="1108" fetchpriority="high">
       </div>
     </div>
   </div>
 
-  <section id="tour">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>A peek inside</h2>
-        <p>A quick look at what's coming.</p>
+  <section id="inside">
+    <div class="wrap center gallery-head">
+      <p class="eyebrow">A look inside</p>
+      <h2 class="headline">Made for collectors <span class="gold">who wear them.</span></h2>
+      <p class="lede">Every screen, as it looks on your phone.</p>
+    </div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="App screenshots">
+      <img src="assets/panel_01.jpg" alt="Daily wrist check: log what's on your wrist" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_02.jpg" alt="Not a list. A watch box." width="600" height="1304" loading="lazy">
+      <img src="assets/panel_03.jpg" alt="Your collection: owned, wishlist and archive" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_04.jpg" alt="Watch details: specs, purchase, papers and warranty" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_05.jpg" alt="Your phone is your timegrapher" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_06.jpg" alt="Wrist Journal: every wear, remembered" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_07.jpg" alt="Cost per wear for every watch" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_08.jpg" alt="Share your stats as a card" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_09.jpg" alt="Monthly Wrist Report: your month on the podium" width="600" height="1304" loading="lazy">
+      <img src="assets/panel_10.jpg" alt="Time Setter: moon phase and GMT" width="600" height="1304" loading="lazy">
+    </div>
+    <div class="gallery-nav">
+      <button type="button" id="galPrev" aria-label="Previous screens">‹</button>
+      <button type="button" id="galNext" aria-label="Next screens">›</button>
+    </div>
+  </section>
+
+  <section class="box-section" id="watch-box">
+    <div class="wrap box-grid">
+      <div class="box-art">
+        <img src="assets/box_showcase.jpg" alt="The Tiger Lugs Watch Box: twelve watches in a virtual watch box" width="900" height="904" loading="lazy">
       </div>
-      <div class="card tour" id="tourCard" aria-roledescription="carousel" aria-label="App highlights">
-        <div class="bars" aria-hidden="true"></div>
-        <div class="slide-stage" id="stage">
-          <div class="track" id="track">
-          <div class="slide">
-            <img src="assets/cub_first_wear.webp" alt="" width="230" height="230">
-            <h3>Log a wear in <em>one tap</em></h3>
-            <p>Pick today's watch and tap once. Tiger Lugs remembers every day each piece spent on your wrist.</p>
+      <div>
+        <p class="eyebrow">The Tiger Lugs Watch Box</p>
+        <h2 class="headline">Not a list. <span class="gold">A watch box.</span></h2>
+        <p class="lede">Most collection apps give you a list or a grid. Tiger Lugs builds a virtual watch box that looks like the real one at home, with your own watches inside.</p>
+        <ul class="points">
+          <li><span><strong>A real watch box, on your phone</strong>Not a grid of photos. A box you'd recognize from your dresser, built around your collection.</span></li>
+          <li><span><strong>Your own watches</strong>Upload a picture of your watch and we remove the background, so it sits right in its slot.</span></li>
+          <li><span><strong>Arranged your way</strong>Move watches between slots, and build more than one box.</span></li>
+          <li><span><strong>Showcase</strong>Open Showcase and the box fills your screen. Share it in one tap.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:32px">
+        <p class="eyebrow">Beyond the box</p>
+        <h2 class="headline">Small habit. <span class="gold">Big picture.</span></h2>
+      </div>
+      <div class="features">
+        <article class="card feature">
+          <p class="eyebrow">Daily wrist check</p>
+          <h3>Log what's on your wrist</h3>
+          <p>One tap logs the watch you're wearing. Build a streak, with freezes for the days you skip.</p>
+        </article>
+        <article class="card feature">
+          <p class="eyebrow">Cost per wear</p>
+          <h3>Know what each watch costs</h3>
+          <p>The true cost of every watch, and of the whole collection, worked out for you as you log your wears.</p>
+        </article>
+        <article class="card feature">
+          <p class="eyebrow">Wrist Journal</p>
+          <h3>Every wear, remembered</h3>
+          <p>Your history by day and by occasion, with a Wrist Report at the end of every month.</p>
+        </article>
+        <article class="card feature">
+          <p class="eyebrow">Bench tools</p>
+          <h3>A timegrapher in your pocket</h3>
+          <p>Rate, beat error and beat rate in 30 seconds, plus a moon phase and GMT setter.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <ul class="trust">
+        <li><img src="assets/cub_camera.webp" alt="" width="56" height="56" loading="lazy">Your photos are processed on your phone.</li>
+        <li><img src="assets/cub_key.webp" alt="" width="56" height="56" loading="lazy">No ads. Your collection stays yours.</li>
+        <li><img src="assets/cub_loupe.webp" alt="" width="56" height="56" loading="lazy">21,000+ watches from 205 brands, or add yours by hand.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="android">
+    <div class="wrap">
+      <div class="card android" id="signup">
+        <form id="waitlistForm" novalidate>
+          <p class="eyebrow">On Android?</p>
+          <h2 class="headline" style="font-size:clamp(26px,5.6vw,34px)">We're on our way.</h2>
+          <p style="color:var(--muted);margin:0 0 16px">Leave your email and we'll write once, when Tiger Lugs reaches Google Play.</p>
+          <div class="field">
+            <label for="email" class="hp">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="btn" type="submit" id="submitBtn">TELL ME</button>
           </div>
-          <div class="slide">
-            <img src="assets/cub_journal.webp" alt="" width="230" height="230">
-            <h3>Build a streak you'll <em>want to keep</em></h3>
-            <p>A 7-day rhythm, streak freezes for the busy days, and a journal of every wear and every occasion.</p>
-          </div>
-          <div class="slide">
-            <img src="assets/cub_hello.webp" alt="" width="230" height="230">
-            <h3>See what each watch <em>really costs</em></h3>
-            <p>Cost per wear drops every time you strap one on, so your favourites prove their worth.</p>
-          </div>
-          <div class="slide">
-            <img src="assets/cub_watchbox.webp" alt="" width="230" height="230">
-            <h3>Your collection, <em>in a box</em></h3>
-            <p>A photorealistic virtual watch box. Snap a photo and we lift the background so every watch sits on its cushion.</p>
-          </div>
-          <div class="slide">
-            <img src="assets/cub_insights.webp" alt="" width="230" height="230">
-            <h3>Know your rotation <em>inside out</em></h3>
-            <p>Most worn, the styles you reach for, and the pieces still waiting for their turn.</p>
-          </div>
-          <div class="slide">
-            <img src="assets/cub_loupe.webp" alt="" width="230" height="230">
-            <h3>Bench tools, <em>built in</em></h3>
-            <p>Set the time to the second, line up your moon phase, and check your watch's accuracy with the Time Grapher.</p>
-          </div>
-          </div>
-        </div>
-        <div class="tour-nav">
-          <button type="button" id="prevBtn" aria-label="Previous">‹</button>
-          <button type="button" id="nextBtn" aria-label="Next">›</button>
+          <div class="hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+          <p class="error" id="formError" role="alert"></p>
+          <p class="fine">One email when Android is ready. Unsubscribe anytime. See our <a href="privacy/">Privacy Policy</a>.</p>
+        </form>
+        <div class="done" aria-live="polite">
+          <img src="assets/cub_celebrate.webp" alt="" width="120" height="120">
+          <h3>You're on the list.</h3>
+          <p>We'll email you when Tiger Lugs lands on Android.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="faq" style="padding-top:0">
     <div class="wrap">
-      <div class="section-head"><h2>Questions</h2></div>
+      <div class="center" style="margin-bottom:32px">
+        <p class="eyebrow">Questions</p>
+        <h2 class="headline">Good to know.</h2>
+      </div>
       <div class="faq">
-        <details class="card"><summary>When does Tiger Lugs launch?</summary><p>Soon, on iPhone and Android at the same time. Join the list and you'll be the first to know.</p></details>
-        <details class="card"><summary>What will you email me?</summary><p>The launch announcement, and a heads-up if we open early access. No spam, and every email has an unsubscribe link.</p></details>
-        <details class="card"><summary>Is my collection private?</summary><p>Yes. Your collection is yours. We don't sell your data, and what you add stays private to your account.</p></details>
-        <details class="card"><summary>Who makes Tiger Lugs?</summary><p>VinDee LLC, an independent company in Vista, California, building the app we wanted for our own watches.</p></details>
+        <details class="card"><summary>What is Tiger Lugs?</summary><p>Tiger Lugs is an app for watch collectors who wear their watches. You log the watch on your wrist each day, keep your collection in a virtual watch box, and see what each watch really costs per wear. It's made by VinDee LLC in Vista, California.</p></details>
+        <details class="card"><summary>What is the Tiger Lugs Watch Box?</summary><p>The Tiger Lugs Watch Box is a virtual watch box that looks like a real one. Upload a picture of each watch and Tiger Lugs removes the background, so it sits right in its own slot. You can arrange the slots, keep more than one box, and open Showcase to see the box full screen.</p></details>
+        <details class="card"><summary>Is Tiger Lugs free?</summary><p>Yes. Tiger Lugs is free to download and use, and you can stay on the free plan for as long as you like. An optional membership adds more for bigger collections.</p></details>
+        <details class="card"><summary>Is Tiger Lugs on Android?</summary><p>Not yet. Tiger Lugs is on iPhone today. <a href="#android">Leave your email</a> and we'll write once, when it reaches Google Play.</p></details>
+        <details class="card"><summary>Is my watch collection private?</summary><p>Yes. Your photos are processed on your phone, there are no ads, and we don't sell your data. What you add stays private to your account.</p></details>
+        <details class="card"><summary>Will my watch be in Tiger Lugs?</summary><p>Very likely. The catalog covers more than 21,000 watches from 205 brands. If yours isn't there, Tiger Lugs can look it up for you and fill in the specs, or you can add it by hand.</p></details>
       </div>
     </div>
   </section>
 
-  <section class="cta-again">
+  <section class="finale tight">
     <div class="wrap">
-      <img src="assets/cub_bell.webp" alt="" width="140" height="140">
-      <h2>Don't miss the launch.</h2>
-      <a class="btn" href="#signup" style="display:inline-flex;align-items:center;text-decoration:none">NOTIFY ME AT LAUNCH</a>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6831393095" aria-label="Download Tiger Lugs on the App Store">
+          <img src="assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48">
+        </a>
+      </div>
     </div>
   </section>
 </main>
@@ -288,9 +429,11 @@
       <a href="terms/">Terms of Service</a>
       <a href="delete-account/">Delete Account</a>
       <a href="mailto:support@tigerlugs.com">support@tigerlugs.com</a>
+      <a href="https://instagram.com/tigerlugs">Instagram</a>
     </nav>
     <p>Tiger Lugs is made and operated by VinDee LLC, a California limited liability company based in Vista, CA.</p>
-    <p>Not affiliated with any watch brand. All trademarks belong to their owners.</p>
+    <p>Not affiliated with any watch brand. Watches shown are from an invented demo collection. All trademarks belong to their owners.</p>
+    <p class="legal-apple">Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
     <p>© 2026 VinDee LLC. All rights reserved.</p>
   </div>
 </footer>
@@ -299,20 +442,8 @@
 (() => {
   const SUPABASE_URL = 'https://tnzndqssiehrnmivxlwu.supabase.co';
   const SUPABASE_KEY = 'sb_publishable_aTHOy-fTEKtIKIsXwKXWsg_DIu_5Hw5';
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Hero cub: the same wave the app's Welcome cub does, then a blink now and then.
-  const cub = document.getElementById('heroCub');
-  const frames = ['cub_wave_wave_mid', 'cub_wave_wave2', 'cub_wave_wave_mid', 'cub_wave', 'cub_wave_wave_mid', 'cub_wave_wave2', 'cub_wave_wave_mid', 'cub_wave'];
-  ['cub_wave_wave_mid', 'cub_wave_wave2', 'cub_wave_blink'].forEach(f => { const i = new Image(); i.src = `assets/${f}.webp`; });
-  const show = f => { cub.src = `assets/${f}.webp`; };
-  const wave = () => frames.forEach((f, i) => setTimeout(() => show(f), i * 130));
-  const blink = () => { show('cub_wave_blink'); setTimeout(() => show('cub_wave'), 140); };
-  if (!reduce) {
-    setTimeout(wave, 600);
-    let beat = 0;
-    setInterval(() => { (++beat % 3 === 0) ? wave() : blink(); }, 3200);
-  }
+  // The private preview has no keys: signups are simulated there.
+  const PREVIEW = !SUPABASE_URL.startsWith('https://');
 
   // Where the visitor came from: ?ref=reddit, a utm_source, or the referrer's site.
   const params = new URLSearchParams(location.search);
@@ -322,20 +453,19 @@
   }
   source = (source || 'direct').slice(0, 40);
 
-  // Signup
+  // Gallery arrows: one panel at a time
+  const gal = document.getElementById('gallery');
+  const step = () => (gal.querySelector('img')?.getBoundingClientRect().width || 280) + 12;
+  document.getElementById('galPrev').addEventListener('click', () => gal.scrollBy({ left: -step(), behavior: 'smooth' }));
+  document.getElementById('galNext').addEventListener('click', () => gal.scrollBy({ left: step(), behavior: 'smooth' }));
+
+  // Android waitlist: the same launch list, marked Android
   const card = document.getElementById('signup');
   const form = document.getElementById('waitlistForm');
   const email = document.getElementById('email');
   const btn = document.getElementById('submitBtn');
   const err = document.getElementById('formError');
-  let platform = null;
-  document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
-    const on = chip.getAttribute('aria-pressed') !== 'true';
-    document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', 'false'));
-    chip.setAttribute('aria-pressed', on ? 'true' : 'false');
-    platform = on ? chip.dataset.platform : null;
-  }));
-  const fail = msg => { err.textContent = msg; err.style.display = 'block'; btn.disabled = false; btn.textContent = 'NOTIFY ME AT LAUNCH'; };
+  const fail = msg => { err.textContent = msg; err.style.display = 'block'; btn.disabled = false; btn.textContent = 'TELL ME'; };
   form.addEventListener('submit', async e => {
     e.preventDefault();
     err.style.display = 'none';
@@ -343,11 +473,12 @@
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value)) { fail('Please enter a valid email address.'); email.focus(); return; }
     if (form.company.value) { card.classList.add('is-done'); return; } // bots fill the hidden field
     btn.disabled = true; btn.textContent = 'SAVING…';
+    if (PREVIEW) { setTimeout(() => card.classList.add('is-done'), 500); return; }
     try {
       const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/join_launch_waitlist`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
-        body: JSON.stringify({ p_email: value, p_platform: platform, p_source: source }),
+        body: JSON.stringify({ p_email: value, p_platform: 'android', p_source: source }),
       });
       if (res.ok) { card.classList.add('is-done'); return; }
       const body = await res.json().catch(() => ({}));
@@ -355,60 +486,6 @@
     } catch (_) {
       fail('Couldn\'t reach us. Check your connection and try again.');
     }
-  });
-  document.getElementById('shareBtn').addEventListener('click', async () => {
-    const data = { title: 'Tiger Lugs', text: 'A new app for watch collectors, coming soon. Join the launch list:', url: 'https://tigerlugs.com/' };
-    if (navigator.share) { try { await navigator.share(data); } catch (_) {} return; }
-    try { await navigator.clipboard.writeText(data.url); document.getElementById('shareBtn').textContent = 'Link copied'; } catch (_) {}
-  });
-
-  // Tour: a slideshow that advances on its own every few seconds (it never
-  // waits for a click), with arrows, taps and swipes as extras. It only
-  // pauses while a finger is on it or the tab is hidden.
-  const slides = [...document.querySelectorAll('.slide')];
-  const track = document.getElementById('track');
-  const bars = document.querySelector('.bars');
-  slides.forEach(() => { const s = document.createElement('span'); s.appendChild(document.createElement('i')); bars.appendChild(s); });
-  const fills = [...bars.querySelectorAll('i')];
-  const DURATION = 4200;
-  let idx = 0, start = performance.now(), held = false;
-  const go = n => {
-    const next = (n + slides.length) % slides.length;
-    // Wrapping round jumps straight back instead of sweeping across every slide.
-    const wrap = Math.abs(next - idx) > 1;
-    track.classList.toggle('no-anim', wrap);
-    idx = next;
-    track.style.transform = `translateX(-${idx * 100}%)`;
-    if (wrap) requestAnimationFrame(() => requestAnimationFrame(() => track.classList.remove('no-anim')));
-    fills.forEach((f, i) => { f.style.width = i < idx ? '100%' : '0%'; });
-    slides.forEach((s, i) => s.setAttribute('aria-hidden', i === idx ? 'false' : 'true'));
-    start = performance.now();
-  };
-  // A plain timer, not requestAnimationFrame: rAF stops in background tabs
-  // and in some embedded frames, which would freeze the slideshow.
-  let elapsed = 0;
-  setInterval(() => {
-    if (held || document.hidden) return;
-    elapsed = Math.min(DURATION, performance.now() - start);
-    fills[idx].style.width = (elapsed / DURATION * 100) + '%';
-    if (elapsed >= DURATION) go(idx + 1);
-  }, 50);
-  go(0);
-  const stage = document.getElementById('stage');
-  stage.addEventListener('click', e => {
-    const r = stage.getBoundingClientRect();
-    go(e.clientX - r.left < r.width / 3 ? idx - 1 : idx + 1);
-  });
-  document.getElementById('prevBtn').addEventListener('click', () => go(idx - 1));
-  document.getElementById('nextBtn').addEventListener('click', () => go(idx + 1));
-  let x0 = null, heldAt = 0;
-  stage.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; held = true; heldAt = performance.now(); }, { passive: true });
-  stage.addEventListener('touchend', e => {
-    held = false;
-    start += performance.now() - heldAt; // resume where it was
-    if (x0 === null) return;
-    const dx = e.changedTouches[0].clientX - x0; x0 = null;
-    if (Math.abs(dx) > 40) { e.preventDefault(); go(dx < 0 ? idx + 1 : idx - 1); }
   });
 })();
 </script>

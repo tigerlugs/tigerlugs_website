@@ -8,6 +8,19 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-07-launch
+
+- Tiger Lugs 1.0 is on the App Store (US). The homepage is no longer a
+  waitlist: hero with the App Store badge and the Watch Box, a gallery of the
+  ten App Store panels, the Watch Box section, "Beyond the box" cards, trust
+  strip, an Android notify-me form (same launch list, platform "android"),
+  FAQ, and a closing badge. Smart App Banner and App Store JSON-LD added.
+- /blog: first post, "Why I Built Tiger Lugs" (built by
+  `tool/website/build_blog.py` from `docs/blog/`), plus a list page.
+- robots.txt and sitemap.xml added.
+- Pictures: all from the invented demo collection (no real brands); the
+  celebrating cub redrawn (one watch, no teeth).
+
 ## public-2026-12-06-analytics-traits
 
 - /privacy: the usage-analytics paragraph now says events can include the brands
