@@ -8,6 +8,13 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-15-delete-path
+
+- /delete-account and /privacy: the in-app path is now Settings › Manage
+  Account › Delete Account (1.0.3). /delete-account also tells people on older
+  versions where to find it (Settings, under Sign Out). Nothing else changed:
+  the unpublished country-expansion edits in docs/legal/ are not included.
+
 ## public-2026-12-15-android
 
 - Tiger Lugs is live on Google Play: "Now on iPhone and Android" above the
