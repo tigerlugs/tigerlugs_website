@@ -8,6 +8,20 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-15-android
+
+- Tiger Lugs is live on Google Play: "Now on iPhone and Android" above the
+  headline, a Google Play badge beside the App Store badge (hero and finale),
+  FAQ "Is Tiger Lugs on Android?" answers Yes with both store links, structured
+  data lists iOS and Android with both download links.
+- Android notify-me form removed (section, styles and its Supabase script).
+- Hero line: "let insights like cost per wear show which pieces earn their place."
+- New hero picture (current Home beside the full 12-watch box), 10 gallery
+  panels matching the App Store screenshots, new share image.
+- Blog post card: "Tiger Lugs is on iPhone and Android." with both badges
+  (was "Android is on its way: get notified").
+- Footers: Google Play trademark line beside Apple's; blog footer gains both.
+
 ## public-2026-12-07-header-sync
 
 - The homepage and blog headers are now identical: same height, wordmark
