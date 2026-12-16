@@ -8,6 +8,16 @@ check out its files and publish them again.
 Homepage source: `tool/website/index.template.html` in the app repo.
 Legal pages: built from `docs/legal/` by `tool/build_legal_site.py`.
 
+## public-2026-12-16-wave2-legal
+
+Privacy policy and terms for Australia, New Zealand and Singapore (Wave 2),
+effective December 16, 2026. Privacy: access/correct/copy and withdraw
+consent, section 8 "Where your data goes, and your rights outside the US"
+with the three regulators, breach notice, privacy officer contact. Terms:
+consumer-rights clause (Australian Consumer Law etc.), refunds and "as is"
+limited by law, local mandatory laws kept. Homepage, blog and Delete
+Account page unchanged.
+
 ## public-2026-12-15-delete-path
 
 - /delete-account and /privacy: the in-app path is now Settings › Manage
